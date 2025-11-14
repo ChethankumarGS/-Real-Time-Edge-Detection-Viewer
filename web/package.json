@@ -1,0 +1,22 @@
+{
+  "name": "edge-detection-viewer",
+  "version": "1.0.0",
+  "description": "TypeScript web viewer for edge detection results",
+  "main": "dist/viewer.js",
+  "scripts": {
+    "build": "tsc",
+    "watch": "tsc --watch",
+    "serve": "npx http-server . -p 8080"
+  },
+  "keywords": [
+    "edge-detection",
+    "typescript",
+    "opencv"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "typescript": "^5.3.3"
+  }
+}
+
